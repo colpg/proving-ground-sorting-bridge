@@ -1,0 +1,14 @@
+id = "lower_iff"
+kind = "prove"
+theorem = "Bridge.lower_iff"
+statement = "Bridge.lower_iff.Statement"
+level = "hard"
+places = 3
+uses = []
+fidelity = "unreviewed"
+note = "It has a cut into the two directions of the statement about upper bounds. The registry writes a lower bound as: every sorting network has at least so many comparators."
+
+[source]
+id = "This goal's two source files: Sorting/Defs.lean of colpg/proving-ground-sorting-networks at commit 8d25e79, and formal/LeapsInBounds/Statements/SortingNetwork.lean of daniel-munro/leaps-in-bounds at commit 819c422"
+address = "https://github.com/daniel-munro/leaps-in-bounds/blob/819c422b1908109fa934f1a4f6164bc3b989fc32/formal/LeapsInBounds/Statements/SortingNetwork.lean"
+in_words = "\"s comparators are not enough to sort n values\" means the same in both formal statements."
