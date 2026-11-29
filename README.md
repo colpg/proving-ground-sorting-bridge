@@ -92,14 +92,20 @@ enough to see which it is.
 
 - This is not new mathematics. Every problem here is a statement about two definitions, and each
   is expected to have a short proof. Nothing accepted here is a result about sorting networks.
-- **The maintainer has answers to all of them, and has not built them against this repository.**
-  The maintainer's machine builds nothing that depends on Mathlib, because building a dependency
-  runs its code. So the 10 answers were judged, by `lake comparator --paranoid`, in a
-  shadow copy of this goal: the same files, with the registry's file replaced by a copy in which
-  the module lines are dropped and the sign for the natural numbers is written `Nat`, and with no
-  dependency. All were accepted there on 2026-11-29. Whether each also builds with Mathlib's own
-  lemmas in scope is for the first prover to show. The file that holds the answers has the SHA-256
-  `c5c1238acbd91b9e12b9c1db9f96d9b4b1e48e8918c8404b1374d88cc3ba258c`, published here so that it can later be shown to have existed on this day.
+- **The maintainer has answers to all of them, and since 2026-11-29 they are public, in
+  [`reference/`](reference/).** They were held back at first, with the SHA-256 of their file given
+  here: `c5c1238acbd91b9e12b9c1db9f96d9b4b1e48e8918c8404b1374d88cc3ba258c`.
+- **How those answers were checked.** The maintainer's machine builds nothing that depends on
+  Mathlib, because building a dependency runs its code. So the 10 answers were first
+  judged, by `lake comparator --paranoid`, in a shadow copy of this goal: the same files, with the
+  registry's file replaced by a copy in which the module lines are dropped and the sign for the
+  natural numbers is written `Nat`, and with no dependency. All were accepted there on 2026-11-29.
+  The same day they were judged against this goal itself, with Mathlib, on a GitHub runner: in a
+  scratch copy of this repository at commit `e97cc76`, with the 10 files and the two
+  closing proofs under `Proofs/`, the goal's own workflow accepted 14 of 14
+  ([run 46277671168](https://github.com/reticuli-labs/pg-checker-trial/actions/runs/46277671168)).
+  That is the maintainer's check and not Proving Ground's verdict: every problem stays open here
+  until an answer to it has been judged by Proving Ground.
 - The answers use Lean's core library only: `omega`, `simp`, induction on the network. They rest
   on `propext` and `Quot.sound`. The implication of the cut of `lower_iff`, which is in `Cuts/`,
   also uses `Classical.choice`.
