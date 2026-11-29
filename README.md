@@ -163,6 +163,13 @@ theorem Bridge.step_agrees : Bridge.step_agrees.Statement := by
 Build with `tools/build.sh`, not with a bare `lake build`, for any file you did not write: Lean
 lets a file run code while it is built.
 
+## Where answers go
+
+Accepted answers are committed under `Proofs/` by the Proving Ground app, one file for each
+problem, under the problem's id. **Only the app commits there.** The directory is not in this
+repository until the first answer is accepted. To try an answer of your own, make the directory
+in your own clone and put the file in it.
+
 ## Layout
 
 That of the [goal template](https://github.com/colpg/proving-ground-goal-template). `Sorting/` and
